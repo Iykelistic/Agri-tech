@@ -50,82 +50,104 @@ export default function About() {
             </div>
           </div>
 
-          {/* Decorative SVG */}
+          {/* Decorative SVG — rich illustration */}
           <div className="flex justify-center lg:justify-end">
             <svg
-              viewBox="0 0 420 480"
+              viewBox="0 0 420 560"
               fill="none"
               xmlns="http://www.w3.org/2000/svg"
               className="w-full max-w-sm lg:max-w-md"
             >
-              {/* Farmland layers */}
-              <rect x="0" y="320" width="420" height="160" rx="8" fill="#78350f" opacity="0.08" />
-              <rect x="0" y="340" width="420" height="140" rx="8" fill="#78350f" opacity="0.1" />
-
-              {/* Warehouse */}
-              <rect x="100" y="200" width="220" height="140" rx="8" fill="#15803d" opacity="0.12" />
-              <rect x="100" y="200" width="220" height="140" rx="8" stroke="#15803d" strokeWidth="2" />
-              <polygon points="80,200 210,130 340,200" fill="#15803d" opacity="0.15" />
-              <polygon points="80,200 210,130 340,200" stroke="#15803d" strokeWidth="2" />
-              {/* Door */}
-              <rect x="180" y="270" width="60" height="70" rx="4" fill="white" stroke="#15803d" strokeWidth="1.5" />
-
-              {/* Grain sacks */}
-              <ellipse cx="155" cy="295" rx="22" ry="16" fill="#fef3c7" stroke="#78350f" strokeWidth="1.5" />
-              <ellipse cx="155" cy="275" rx="22" ry="16" fill="#fef3c7" stroke="#78350f" strokeWidth="1.5" />
-              <ellipse cx="265" cy="295" rx="22" ry="16" fill="#fef3c7" stroke="#78350f" strokeWidth="1.5" />
-              <ellipse cx="265" cy="275" rx="22" ry="16" fill="#fef3c7" stroke="#78350f" strokeWidth="1.5" />
-
-              {/* Blockchain chain link */}
-              <g transform="translate(185, 60)">
-                <rect x="0"  y="0"  width="50" height="28" rx="14" fill="#bbf7d0" stroke="#15803d" strokeWidth="2" />
-                <rect x="35" y="0"  width="50" height="28" rx="14" fill="#bbf7d0" stroke="#15803d" strokeWidth="2" />
-                <text x="8"  y="19" fontFamily="monospace" fontSize="10" fill="#052e16">0xA3</text>
-                <text x="43" y="19" fontFamily="monospace" fontSize="10" fill="#052e16">0xF7</text>
-              </g>
-
-              {/* Arrow from warehouse to blockchain */}
-              <path
-                d="M210 200 C210 160 210 130 210 105"
-                stroke="#15803d"
-                strokeWidth="2"
-                strokeDasharray="6 4"
-                markerEnd="url(#arrow)"
-              />
               <defs>
-                <marker id="arrow" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto">
-                  <path d="M0,0 L8,4 L0,8 Z" fill="#15803d" />
+                <marker id="chevron" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto">
+                  <path d="M2 2 L8 5 L2 8" stroke="#15803d" strokeWidth="1.5" fill="none" strokeLinecap="round" strokeLinejoin="round"/>
                 </marker>
               </defs>
 
+              {/* Blockchain hex nodes */}
+              <polygon points="155,18 175,6 195,18 195,42 175,54 155,42" fill="#bbf7d0" stroke="#15803d" strokeWidth="2"/>
+              <text x="175" y="33" textAnchor="middle" fontFamily="monospace" fontSize="10" fontWeight="600" fill="#052e16">0xA3</text>
+              <line x1="196" y1="30" x2="224" y2="30" stroke="#15803d" strokeWidth="2"/>
+              <polygon points="225,18 245,6 265,18 265,42 245,54 225,42" fill="#bbf7d0" stroke="#15803d" strokeWidth="2"/>
+              <text x="245" y="33" textAnchor="middle" fontFamily="monospace" fontSize="10" fontWeight="600" fill="#052e16">0xF7</text>
+
+              {/* Dashed line + chevron arrows */}
+              <line x1="210" y1="55" x2="210" y2="74" stroke="#15803d" strokeWidth="2" strokeDasharray="5 3"/>
+              <polyline points="197,90 210,78 223,90" fill="none" stroke="#15803d" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round"/>
+              <polyline points="197,100 210,88 223,100" fill="none" stroke="#15803d" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" opacity="0.6"/>
+              <polyline points="197,110 210,98 223,110" fill="none" stroke="#15803d" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" opacity="0.3"/>
+
+              {/* Roof */}
+              <polygon points="70,195 210,115 350,195" fill="#15803d" opacity="0.18"/>
+              <polyline points="70,195 210,115 350,195" stroke="#15803d" strokeWidth="2.5" strokeLinejoin="round"/>
+              <line x1="210" y1="115" x2="210" y2="195" stroke="#15803d" strokeWidth="1.5" strokeDasharray="6 4" opacity="0.5"/>
+
+              {/* Warehouse body */}
+              <rect x="80" y="195" width="260" height="165" rx="4" fill="#15803d" opacity="0.1"/>
+              <rect x="80" y="195" width="260" height="165" rx="4" stroke="#15803d" strokeWidth="2"/>
+
+              {/* IoT sensor rings left */}
+              <circle cx="112" cy="240" r="14" fill="white" stroke="#15803d" strokeWidth="1.5" opacity="0.8"/>
+              <circle cx="112" cy="240" r="7"  fill="#15803d" opacity="0.25"/>
+              {/* IoT sensor rings right */}
+              <circle cx="308" cy="240" r="14" fill="white" stroke="#15803d" strokeWidth="1.5" opacity="0.8"/>
+              <circle cx="308" cy="240" r="7"  fill="#15803d" opacity="0.25"/>
+
+              {/* Grain sack left */}
+              <path d="M128,310 Q128,280 148,272 Q168,264 168,280 Q178,268 175,290 Q180,310 165,325 Q148,335 132,325 Z"
+                fill="#d4a06a" stroke="#a0622a" strokeWidth="1.5"/>
+              <ellipse cx="153" cy="272" rx="10" ry="5" fill="#a0622a" opacity="0.7"/>
+              <ellipse cx="145" cy="295" rx="8" ry="12" fill="white" opacity="0.15" transform="rotate(-15,145,295)"/>
+
+              {/* Grain sack right */}
+              <path d="M252,310 Q252,280 272,272 Q292,264 292,280 Q302,268 299,290 Q304,310 289,325 Q272,335 256,325 Z"
+                fill="#d4a06a" stroke="#a0622a" strokeWidth="1.5"/>
+              <ellipse cx="277" cy="272" rx="10" ry="5" fill="#a0622a" opacity="0.7"/>
+              <ellipse cx="269" cy="295" rx="8" ry="12" fill="white" opacity="0.15" transform="rotate(-15,269,295)"/>
+
+              {/* Door / receipt slot */}
+              <rect x="183" y="255" width="54" height="105" rx="5" fill="white" stroke="#15803d" strokeWidth="1.5"/>
+
+              {/* Dashed line warehouse → phone */}
+              <line x1="210" y1="360" x2="210" y2="390" stroke="#15803d" strokeWidth="2" strokeDasharray="5 3"/>
+
+              {/* Platform / pedestal */}
+              <ellipse cx="210" cy="400" rx="100" ry="18" fill="#c8b99a" opacity="0.35"/>
+              <polygon points="130,398 150,430 270,430 290,398" fill="#c8b99a" opacity="0.45"/>
+              <ellipse cx="210" cy="430" rx="80" ry="12" fill="#b0a080" opacity="0.3"/>
+
+              {/* Compass rose bottom left */}
+              <g transform="translate(62,450)" opacity="0.25">
+                <line x1="14" y1="0"  x2="14" y2="28" stroke="#78350f" strokeWidth="1.2"/>
+                <line x1="0"  y1="14" x2="28" y2="14" stroke="#78350f" strokeWidth="1.2"/>
+                <line x1="4"  y1="4"  x2="24" y2="24" stroke="#78350f" strokeWidth="0.8"/>
+                <line x1="24" y1="4"  x2="4"  y2="24" stroke="#78350f" strokeWidth="0.8"/>
+                <polygon points="14,0 11,10 17,10"  fill="#78350f"/>
+                <polygon points="14,28 11,18 17,18" fill="#78350f" opacity="0.5"/>
+                <polygon points="0,14 10,11 10,17"  fill="#78350f" opacity="0.5"/>
+                <polygon points="28,14 18,11 18,17" fill="#78350f" opacity="0.5"/>
+              </g>
+
+              {/* Sparkle bottom right */}
+              <g transform="translate(348,460)" opacity="0.2">
+                <line x1="8" y1="0"  x2="8"  y2="16" stroke="#78350f" strokeWidth="1.5" strokeLinecap="round"/>
+                <line x1="0" y1="8"  x2="16" y2="8"  stroke="#78350f" strokeWidth="1.5" strokeLinecap="round"/>
+                <line x1="2" y1="2"  x2="14" y2="14" stroke="#78350f" strokeWidth="1"   strokeLinecap="round"/>
+                <line x1="14" y1="2" x2="2"  y2="14" stroke="#78350f" strokeWidth="1"   strokeLinecap="round"/>
+              </g>
+
               {/* Mobile phone */}
-              <rect x="170" y="360" width="80" height="100" rx="12" fill="white" stroke="#15803d" strokeWidth="2" />
-              <rect x="177" y="370" width="66" height="72" rx="4" fill="#bbf7d0" />
-              <circle cx="210" cy="450" r="5" fill="#15803d" opacity="0.4" />
-              <text x="186" y="400" fontSize="9" fill="#052e16" fontFamily="sans-serif" fontWeight="600">eWRS</text>
-              <text x="186" y="413" fontSize="8" fill="#15803d" fontFamily="monospace">✓ VERIFIED</text>
-              <text x="186" y="426" fontSize="7" fill="#78350f" fontFamily="sans-serif">₦450,000 loan</text>
-
-              {/* Arrow warehouse → phone */}
-              <path
-                d="M210 340 L210 360"
-                stroke="#15803d"
-                strokeWidth="2"
-                strokeDasharray="4 3"
-              />
-
-              {/* IoT sensor dots */}
-              <circle cx="130" cy="230" r="5" fill="#15803d" opacity="0.5" />
-              <circle cx="290" cy="230" r="5" fill="#15803d" opacity="0.5" />
-              <circle cx="130" cy="230" r="10" stroke="#15803d" strokeWidth="1" opacity="0.2" />
-              <circle cx="290" cy="230" r="10" stroke="#15803d" strokeWidth="1" opacity="0.2" />
-
-              {/* Label */}
-              <text x="120" y="490" fontSize="11" fill="#78350f" fontFamily="sans-serif" fontWeight="600" opacity="0.7">
-                From Grain to Credit in 45 mins
-              </text>
+              <rect x="173" y="390" width="74" height="110" rx="12" fill="white" stroke="#15803d" strokeWidth="2"/>
+              <rect x="180" y="400" width="60" height="88"  rx="5"  fill="#bbf7d0"/>
+              <circle cx="210" cy="492" r="5" fill="#15803d" opacity="0.35"/>
+              <text x="210" y="418" textAnchor="middle" fontFamily="sans-serif" fontSize="7"  fill="#15803d" opacity="0.7" fontWeight="600">LOAN AGREEMENT</text>
+              <line x1="183" y1="422" x2="237" y2="422" stroke="#15803d" strokeWidth="0.8" opacity="0.4"/>
+              <text x="190" y="436" fontFamily="sans-serif" fontSize="11" fontWeight="700" fill="#052e16">eWRS</text>
+              <text x="190" y="451" fontFamily="sans-serif" fontSize="9"  fontWeight="600" fill="#15803d">✓ VERIFIED</text>
+              <text x="190" y="465" fontFamily="sans-serif" fontSize="8"  fill="#78350f">₦450,000 loan</text>
             </svg>
           </div>
+
         </div>
       </div>
     </section>

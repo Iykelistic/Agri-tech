@@ -118,14 +118,14 @@ export default function Navbar() {
 
       {/* Mobile dropdown */}
       {menuOpen && (
-        <div className="lg:hidden bg-white/98 backdrop-blur-md shadow-lg border-t border-gray-100">
+        <div className="lg:hidden border-t border-gray-200 shadow-xl" style={{ backgroundColor: '#ffffff' }}>
           <div className="px-4 py-4 flex flex-col gap-1">
             {navLinks.map((link) => (
               <a
                 key={link.href}
                 href={link.href}
                 onClick={(e) => handleNav(e, link.href)}
-                className="text-gray-700 font-medium py-2.5 px-3 rounded-lg hover:bg-brand-cream hover:text-brand-primary transition-colors"
+                className="font-semibold py-3 px-4 rounded-xl hover:bg-brand-cream transition-colors" style={{ color: '#052e16' }}
               >
                 {link.label}
               </a>
