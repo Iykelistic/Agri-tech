@@ -41,7 +41,7 @@ const steps = [
   {
     number: '04',
     title: 'Receive',
-    description: 'An Electronic Warehouse Receipt (eWRS) is sent directly to the farmer's mobile device — readable even on a basic smartphone.',
+    description: `An Electronic Warehouse Receipt (eWRS) is sent directly to the farmer's mobile device — readable even on a basic smartphone.`,
     icon: (
       <svg viewBox="0 0 40 40" fill="none" className="w-8 h-8">
         <rect x="12" y="4" width="16" height="32" rx="4" fill="#bbf7d0" stroke="#15803d" strokeWidth="1.5"/>

@@ -3,7 +3,7 @@ import { useScrollAnimation } from '../hooks/useScrollAnimation'
 const features = [
   {
     title: 'Digital Twin Framework',
-    description: 'Every bag of grain has a tamper-proof digital mirror on the Hyperledger Fabric blockchain. What's in the warehouse is exactly what's on-chain.',
+    description: `Every bag of grain has a tamper-proof digital mirror on the Hyperledger Fabric blockchain. What's in the warehouse is exactly what's on-chain.`,
     icon: (
       <svg viewBox="0 0 48 48" fill="none" className="w-10 h-10">
         <rect x="4" y="4" width="18" height="18" rx="4" fill="#bbf7d0" stroke="#15803d" strokeWidth="1.5"/>
